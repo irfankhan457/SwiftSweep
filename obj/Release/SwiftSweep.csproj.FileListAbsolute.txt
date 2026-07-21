@@ -1,0 +1,13 @@
+D:\codex\SwiftSweep\obj\Release\SwiftSweep.csprojResolveAssemblyReference.cache
+D:\codex\SwiftSweep\obj\Release\MainWindow.baml
+D:\codex\SwiftSweep\obj\Release\App.baml
+D:\codex\SwiftSweep\obj\Release\MainWindow.g.cs
+D:\codex\SwiftSweep\obj\Release\App.g.cs
+D:\codex\SwiftSweep\obj\Release\SwiftSweep_MarkupCompile.cache
+D:\codex\SwiftSweep\obj\Release\SwiftSweep.g.resources
+D:\codex\SwiftSweep\bin\Release\SwiftSweep.exe
+D:\codex\SwiftSweep\bin\Release\SwiftSweep.pdb
+D:\codex\SwiftSweep\obj\Release\SwiftSweep.exe
+D:\codex\SwiftSweep\obj\Release\SwiftSweep.pdb
+D:\Codex\SwiftSweep\bin\Release\CommunityDefinitions\vscode-logs.json
+D:\Codex\SwiftSweep\obj\Release\SwiftSweep_Content.g.cs

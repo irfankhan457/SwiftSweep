@@ -1,0 +1,8 @@
+{
+  "Version": "1.0.1.0",
+  "DownloadUrl": "https://downloads.example.com/swiftsweep/SwiftSweep-Setup-1.0.1.exe",
+  "Sha256": "REPLACE_WITH_SIGNED_INSTALLER_SHA256",
+  "Publisher": "REPLACE_WITH_CERTIFICATE_SUBJECT",
+  "ReleaseNotesUrl": "https://downloads.example.com/swiftsweep/releases/1.0.1",
+  "Mandatory": false
+}

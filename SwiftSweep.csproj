@@ -1,0 +1,81 @@
+<Project ToolsVersion="Current" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
+    <RootNamespace>SwiftSweep</RootNamespace>
+    <AssemblyName>SwiftSweep</AssemblyName>
+    <LangVersion>7.3</LangVersion>
+    <PlatformTarget>x64</PlatformTarget>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <ApplicationIcon>Assets\SwiftSweep.ico</ApplicationIcon>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Debug|AnyCPU'">
+    <OutputPath>bin\Debug\</OutputPath>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Release|AnyCPU'">
+    <OutputPath>bin\Release\</OutputPath>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xaml" />
+    <Reference Include="WindowsBase" />
+    <Reference Include="PresentationCore" />
+    <Reference Include="PresentationFramework" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Web.Extensions" />
+  </ItemGroup>
+  <ItemGroup>
+    <ApplicationDefinition Include="App.xaml">
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+    </ApplicationDefinition>
+    <Page Include="MainWindow.xaml">
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+    </Page>
+    <Compile Include="App.xaml.cs">
+      <DependentUpon>App.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="MainWindow.xaml.cs">
+      <DependentUpon>MainWindow.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="Models\CleanupItem.cs" />
+    <Compile Include="Models\StartupItem.cs" />
+    <Compile Include="Models\ApplicationInfo.cs" />
+    <Compile Include="Models\ResourceProcess.cs" />
+    <Compile Include="Models\RelocationRecord.cs" />
+    <Compile Include="Models\IntegrationItem.cs" />
+    <Compile Include="Models\DiagnosticItem.cs" />
+    <Compile Include="Models\PluginInfo.cs" />
+    <Compile Include="Models\CommunityDefinitionInfo.cs" />
+    <Compile Include="Models\MaintenanceSettings.cs" />
+    <Compile Include="Models\UpdateInfo.cs" />
+    <Compile Include="Services\CleanupCatalog.cs" />
+    <Compile Include="Services\DiskScanner.cs" />
+    <Compile Include="Services\SafeCleaner.cs" />
+    <Compile Include="Services\StartupService.cs" />
+    <Compile Include="Services\ApplicationService.cs" />
+    <Compile Include="Services\ResourceMonitorService.cs" />
+    <Compile Include="Services\ScheduleService.cs" />
+    <Compile Include="Services\ScheduledCleanupRunner.cs" />
+    <Compile Include="Services\RelocationService.cs" />
+    <Compile Include="Services\IntegrationService.cs" />
+    <Compile Include="Services\DiagnosticsService.cs" />
+    <Compile Include="Services\SignatureVerifier.cs" />
+    <Compile Include="Services\PluginService.cs" />
+    <Compile Include="Services\CommunityDefinitionService.cs" />
+    <Compile Include="Services\MaintenanceService.cs" />
+    <Compile Include="Services\UpdateService.cs" />
+    <Compile Include="Plugins\ISwiftSweepPlugin.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Content Include="CommunityDefinitions\*.json"><CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory></Content>
+    <Resource Include="Assets\SwiftSweep.ico" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>

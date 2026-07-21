@@ -1,0 +1,9 @@
+<Project ToolsVersion="Current" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType><TargetFrameworkVersion>v4.8</TargetFrameworkVersion><RootNamespace>SwiftSweepInstaller</RootNamespace><AssemblyName>SwiftSweep-Release-1-Setup</AssemblyName><LangVersion>7.3</LangVersion><PlatformTarget>x64</PlatformTarget><ApplicationManifest>app.manifest</ApplicationManifest><ApplicationIcon>..\Assets\SwiftSweep.ico</ApplicationIcon>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Release|AnyCPU'"><OutputPath>bin\Release\</OutputPath><Optimize>true</Optimize></PropertyGroup>
+  <ItemGroup><Reference Include="System"/><Reference Include="System.Core"/><Reference Include="System.Drawing"/><Reference Include="System.Windows.Forms"/><Reference Include="Microsoft.CSharp"/></ItemGroup>
+  <ItemGroup><Compile Include="Program.cs"/><Compile Include="AssemblyInfo.cs"/><EmbeddedResource Include="..\bin\Release\SwiftSweep.exe"><LogicalName>SwiftSweep.exe</LogicalName></EmbeddedResource><EmbeddedResource Include="..\Assets\SwiftSweep-icon.png"><LogicalName>SwiftSweep.Icon.png</LogicalName></EmbeddedResource><EmbeddedResource Include="..\CommunityDefinitions\vscode-logs.json"><LogicalName>SwiftSweep.vscode-logs.json</LogicalName></EmbeddedResource><None Include="app.manifest"/></ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>

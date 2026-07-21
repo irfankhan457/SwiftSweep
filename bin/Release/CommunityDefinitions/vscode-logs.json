@@ -1,0 +1,17 @@
+{
+  "SchemaVersion": 1,
+  "Id": "community.vscode.logs",
+  "Name": "VS Code old logs",
+  "Publisher": "SwiftSweep Community",
+  "Rules": [
+    {
+      "Name": "VS Code log files",
+      "Path": "{AppData}\\Code\\logs",
+      "Pattern": "*.log",
+      "Recursive": true,
+      "RequiresAdministrator": false,
+      "DeveloperCache": true,
+      "AllowAutomatic": false
+    }
+  ]
+}

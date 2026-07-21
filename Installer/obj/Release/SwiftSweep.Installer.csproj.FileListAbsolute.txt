@@ -1,0 +1,3 @@
+D:\Codex\SwiftSweep\Installer\obj\Release\SwiftSweep.Installer.csprojResolveAssemblyReference.cache
+D:\Codex\SwiftSweep\Installer\bin\Release\SwiftSweep-Release-1-Setup.exe
+D:\Codex\SwiftSweep\Installer\obj\Release\SwiftSweep-Release-1-Setup.exe

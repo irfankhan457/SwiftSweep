@@ -1,0 +1,6 @@
+SwiftSweep Release 1 checksum
+
+File: SwiftSweep-Release-1-Setup.exe
+SHA-256: A50778E5CB1B6DF12617E56FF720982B67A5BE826E72414CA7AEC8CFB06AC1E4
+
+Note: regenerate this checksum after rebuilding or signing the installer.
